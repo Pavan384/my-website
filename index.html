@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shree Charbhuja Icecream & Mithaiya - Traditional Sweets & Ice Cream</title>
+     <meta name="description" content="Authentic ice cream and traditional mithaiya at Shree Charbhuja. Fresh ice cream, lassi, badamshek, and pure traditional sweets made with love.">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo-section">
+                    <div class="logo-icon">
+                        <i class="fas fa-ice-cream"></i>
+                    </div>
+                    <div class="logo-text">
+                        <h1>Shree Charbhuja</h1>
+                        <p>Icecream & Mithaiya</p>
+                    </div>
+                </div>
+                <nav class="nav">
+                    <a href="#menu">Menu</a>
+                    <a href="#about">About</a>
+                    <a href="#contact">Contact</a>
+                    
+                </nav>
+                <div class="mobile-menu-btn" onclick="toggleMobileMenu()">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="#menu" onclick="toggleMobileMenu()">Menu</a>
+        <a href="#about" onclick="toggleMobileMenu()">About</a>
+        <a href="#contact" onclick="toggleMobileMenu()">Contact</a>
+          
+       
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h2 class="hero-title">
+                    Welcome to <span class="highlight">Shree Charbhuja</span>
+                </h2>
+                <p class="hero-subtitle">
+                    Authentic Ice Cream & Traditional Mithaiya Since Generations
+                </p>
+                <div class="hero-badges">
+                    <div class="badge">
+                        <i class="fas fa-star"></i>
+                        <span>Premium Quality</span>
+                    </div>
+                    <div class="badge">
+                        <i class="fas fa-heart"></i>
+                        <span>Made with Love</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card" data-aos="fade-up">
+                    <div class="feature-icon orange">
+                        <i class="fas fa-ice-cream"></i>
+                    </div>
+                    <h3>Fresh Ice Cream</h3>
+                    <p>Creamy, delicious ice cream made fresh daily with premium ingredients</p>
+                </div>
+                
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="feature-icon yellow">
+                        <i class="fas fa-glass-whiskey"></i>
+                    </div>
+                    <h3>Traditional Drinks</h3>
+                    <p>Authentic lassi and badamshek prepared with traditional recipes</p>
+                </div>
+                
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="feature-icon red">
+                        <i class="fas fa-cookie-bite"></i>
+                    </div>
+                    <h3>Pure Mithaiya</h3>
+                    <p>Handcrafted traditional sweets made with pure ingredients</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Delicious Menu</h2>
+                <p>Taste the authentic flavors of tradition</p>
+            </div>
+
+            <div class="menu-categories">
+                <!-- Ice Cream & Beverages -->
+                <div class="menu-category">
+                    <h3 class="category-title">Ice Cream & Beverages</h3>
+                    <div class="menu-grid">
+                        <div class="menu-item" data-aos="fade-up">
+                            <div class="menu-item-header">
+                                <div class="menu-icon">
+                                    <i class="fas fa-ice-cream"></i>
+                                </div>
+                                <span class="price">₹10</span>
+                            </div>
+                            <h4>Ice Cream</h4>
+                            <p>Fresh homemade ice cream</p>
+                        </div>
+                        
+                        <div class="menu-item" data-aos="fade-up" data-aos-delay="100">
+                            <div class="menu-item-header">
+                                <div class="menu-icon">
+                                    <i class="fas fa-glass-whiskey"></i>
+                                </div>
+                                <span class="price">₹15 HALF And ₹25 Full </span>
+                            </div>
+                            <h4>Lassi</h4>
+                            <p>Traditional yogurt drink</p>
+                        </div>
+                        
+                        <div class="menu-item" data-aos="fade-up" data-aos-delay="200">
+                            <div class="menu-item-header">
+                                <div class="menu-icon">
+                                    <i class="fas fa-cocktail"></i>
+                                </div>
+                                <span class="price">₹20 And ₹30</span>
+                            </div>
+                            <h4>Badamshek</h4>
+                            <p>Rich almond flavored drink</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Traditional Sweets -->
+                <div class="menu-category">
+                    <h3 class="category-title">Traditional Sweets</h3>
+                    <div class="menu-grid">
+                        <div class="menu-item" data-aos="fade-up">
+                            <div class="menu-item-header">
+                                <div class="menu-icon">
+                                    <i class="fas fa-cookie-bite"></i>
+                                </div>
+                                <span class="price">₹240/kg</span>
+                            </div>
+                            <h4>Mithai</h4>
+                            <p>Assorted traditional sweets</p>
+                        </div>
+                        
+                        <div class="menu-item" data-aos="fade-up" data-aos-delay="100">
+                            <div class="menu-item-header">
+                                <div class="menu-icon">
+                                    <i class="fas fa-candy-cane"></i>
+                                </div>
+                                <span class="price">₹360/kg</span>
+                            </div>
+                            <h4>Pedha</h4>
+                            <p>Classic milk-based sweet</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2>About Shree Charbhuja</h2>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        At Shree Charbhuja Icecream and Mithaiya, we have been serving the finest traditional sweets and refreshing ice creams for generations. Our commitment to quality and authentic taste has made us a beloved destination for families seeking genuine flavors.
+                    </p>
+                    <p>
+                        Every product is crafted with pure ingredients and traditional methods, ensuring that each bite brings you the authentic taste of homemade goodness. From our creamy ice creams to our traditional mithaiya, we pride ourselves on maintaining the highest standards of quality and hygiene.
+                    </p>
+                </div>
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <div class="stat-number">100%</div>
+                        <div class="stat-label">Pure Ingredients</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">Fresh</div>
+                        <div class="stat-label">Made Daily</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">Traditional</div>
+                        <div class="stat-label">Recipes</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Visit Us Today</h2>
+                
+                <p>Experience the authentic taste of tradition</p>
+            </div>
+            
+            <div class="contact-grid">
+                <div class="contact-item" data-aos="fade-up">
+                    <div class="contact-icon orange">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h3>Location</h3>
+                    <p>Mahatma Fule chauk, Karajgaon Rikam Tekadi</p>
+                    <p>Visit our shop for fresh ice cream and traditional sweets</p>
+                </div>
+                
+                <div class="contact-item" data-aos="fade-up" data-aos-delay="100">
+                    <div class="contact-icon yellow">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <h3>Call Us</h3>
+                    <p>Contact us for bulk orders and special occasions</p>
+                    <p class="phone Number">9284125899</p>
+                
+                </div>
+                
+                <div class="contact-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="contact-icon red">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Open Daily</h3>
+                    <p>We are Every day open 10 AM to 10 PM</p>
+                    <p>Fresh products available throughout the day</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-ice-cream"></i>
+                    </div>
+                    <span>Shree Charbhuja Icecream & Mithaiya</span>
+                </div>
+                <p>Serving authentic flavors with love and tradition</p>
+                <div class="footer-links">
+                    <span>© 2025 Shree Charbhuja</span>
+                    <span>•</span>
+                    <span>Quality Guaranteed</span>
+                    <span>•</span>
+                    <span>Made Fresh Daily</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
